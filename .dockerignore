@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+
+logs
+models
+
+__pycache__
+*.py[cod]
+.DS_Store
